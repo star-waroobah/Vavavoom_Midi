@@ -20,6 +20,19 @@ Vavavoom is a custom-designed USB-C MIDI keypad built for interactive music crea
 ## 3D view
 <img width="967" height="859" alt="Screenshot 2026-11-02 182628" src="https://github.com/user-attachments/assets/4beb2a65-b567-4571-a4c1-b7add3a25328" />
 
+## Firmware
+My firmware is based on Kai Pereira's MIDI Keypad guide and uses CircuitPython and KMK.
+
+### Modifications
+- Updated GPIO assignments to match my PCB schematic.
+- Added a smart slider function to improve minimum and maximum MIDI value handling and avoid duplicate messages.
+
+The firmware will be tested on the assembled PCB during build week.
+
+### Credits
+Original firmware and hardware guide by Kai Pereira:
+https://github.com/KaiPereira/MIDI-Keypad
+
 
 ## Bill of Materials
 
