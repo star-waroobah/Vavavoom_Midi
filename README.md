@@ -34,22 +34,22 @@ Original firmware and hardware guide by Kai Pereira:
 https://github.com/KaiPereira/MIDI-Keypad
 
 
-## Bill of Materials
+## Bill of Materials (BOM)
 
-| Designator | Footprint | Quantity | Value | Total Cost |
-|------------|-----------|----------|-------|------------|
-| D1, D2, D3 | LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount | 3 | SK6812MINI-E | $3.36 |
-| J1 | Capacitive Keys | 1 | Capacitive Touch Buttons | |
-| RV1, RV2 | Potentiometer_Bourns_PTA1543_Single_Slide | 2 | Slider | $3.16 |
-| SW1, SW2, SW3 | Kailh Choc Low-Profile Switches | 3 | SW_Push | $6.04 |
-| SW4 | RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm | 1 | RotaryEncoder_Switch_MP | $1.44 |
-| U1 | Waveshare ESP32-S3-Zero | 1 | Waveshare ESP32-S3-ZERO | $6.62 |
+| Component | Quantity | Supplier | Total Cost | Link |
+|---|---:|---|---:|---|
+| EC11 Rotary Encoder | 1 | Daraz | $1.99 | [Product](https://www.daraz.pk/products/1-ec11-30-15-15-i615433553.html) |
+| ESP32-S3-ZERO | 1 | Daraz | $6.88 | [Product](https://www.daraz.pk/products/esp32-wifi-5-i1983828380.html) |
+| Custom PCB with Capacitive Touch Keys | 1 order | PCBX | $7.97 | [Website](https://www.pcbx.com/) |
+| Mechanical Switches | 1 pack | Daraz | $4.35 | [Product](https://www.daraz.pk/products/mechanical-keyboard-switch-for-mechanical-gaming-keyboard-5-pin-switches-red10pcs-i1950018328.html) |
+| SK6812MINI-E RGB LEDs | 3 | PCBX (Quote Pending) | $2.89 (Estimated) | Pending |
+| WH148 B10K Rotary Potentiometers | 1 pack (3 pcs) | Daraz | $0.93 | [Product](https://www.daraz.pk/products/3-wh148-10k-i102982029-s1248918203.html) |
+| Estimated Shipping | - | - | $7.99 | - |
+| **Total Estimated Cost** | | | **$33.00** | |
 
-### Totals
+### Component Sourcing Notes
 
-| Vendor | Cost |
-|--------|------|
-| AliExpress | $19.59 |
-| DigiKey | $12.35 |
-| JLCPCB | $12.29 |
-| **Total** | **$44.23** |
+- I replaced the original slide potentiometers with more affordable WH148 B10K rotary potentiometers to stay within my budget without losing functionality.
+- Due to high international shipping costs to Pakistan, I have requested a combined component quotation from PCBX for the SK6812MINI-E LEDs.
+- PCBX is expected to respond within two business days.
+- The BOM and shipping costs are estimates and will be updated once the quotation is received.
